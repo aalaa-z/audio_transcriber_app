@@ -1,0 +1,36 @@
+name: audio_transcriber_app
+description: A new Flutter project for audio transcription.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  http: ^1.1.0    
+  flutter_sound: ^9.2.12    
+  permission_handler: ^12.0.0+1
+  path_provider: ^2.0.13
+  file_saver: ^0.2.14
+  web_socket_channel: ^3.0.3
+  record: ^6.0.0           
+  file_selector: ^1.0.3
+  sqflite: ^2.3.0
+
+
+
+dev_dependencies:
+  flutter_lints: ^3.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/photo_2025-07-01_15-22-19.jpg
